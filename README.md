@@ -63,6 +63,6 @@ Our residual plots showed that errors were randomly distributed around zero, con
 ## How to Run
 1. Clone the repository.
 2. Ensure you have `train.csv` and `test.csv` in the root folder.
-3. Install dependencies:
-- pip install pandas numpy seaborn matplotlib scikit-learn
+3. Install dependencies:\
+`pip install pandas numpy seaborn matplotlib scikit-learn`
 4. Run the Jupyter Notebook: Deliverable_3_Final.ipynb
